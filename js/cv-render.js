@@ -109,7 +109,7 @@ function renderCvExperience() {
         `<div class="cv-role">` +
           `<div class="cv-role-header">` +
             `<span class="cv-role-title">${cvEsc(role.title)}${liveHtml}</span>` +
-            `<span class="cv-role-period">${cvEsc(role.period)} · ${cvEsc(role.duration)}</span>` +
+            `<span class="cv-role-period">${cvEsc(role.period)}</span>` +
           `</div>` +
           `<p class="cv-role-desc">${cvEsc(role.description)}</p>` +
           `<ul class="cv-resp-list" aria-label="Responsibilities">${respHtml}</ul>` +
@@ -122,7 +122,7 @@ function renderCvExperience() {
       `<div class="cv-exp-co">` +
         `<div class="cv-exp-co-header">` +
           `<span class="cv-exp-co-name">${cvEsc(co.company)}</span>` +
-          `<span class="cv-exp-co-meta">${cvEsc(co.type)} · ${cvEsc(co.duration)}${co.location ? ' · 📍 ' + cvEsc(co.location) : ''}</span>` +
+          `<span class="cv-exp-co-meta">${[co.type, co.location].filter(Boolean).map(cvEsc).join(', ')}</span>` +
         `</div>` +
         rolesHtml +
       `</div>`
@@ -165,7 +165,7 @@ function renderCvEducation() {
       `<div class="cv-edu-degree">${cvEsc(ed.degree)}</div>` +
       `<div class="cv-edu-school">${cvEsc(ed.school)}</div>` +
       `<div class="cv-edu-detail">${cvEsc(ed.detail)}</div>` +
-      `<div class="cv-edu-period">${cvEsc(ed.period)} · ${cvEsc(ed.statusLabel)}</div>` +
+      `<div class="cv-edu-period">${cvEsc(ed.period)}</div>` +
     `</div>`
   ).join('');
 
@@ -184,7 +184,7 @@ function renderCvTraining() {
   const itemsHtml = TRAINING.map(tr =>
     `<div class="cv-tr-item">` +
       `<div class="cv-tr-name">${cvEsc(tr.name)}</div>` +
-      `<div class="cv-tr-meta">${cvEsc(tr.issuer)} · ${cvEsc(tr.duration)}</div>` +
+      `<div class="cv-tr-meta">${[tr.issuer, tr.duration, tr.year].filter(Boolean).map(cvEsc).join(', ')}</div>` +
     `</div>`
   ).join('');
 

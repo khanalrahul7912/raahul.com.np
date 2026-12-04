@@ -22,14 +22,16 @@ const SITE_CONFIG = {
 
   /**
    * Short tagline shown as the coloured badge above your name in the hero.
-   * Example: 'Ass. Information Security Analyst @ WorldLink Communications'
+   * Example: 'Asst. Information Security Analyst @ WorldLink Communications'
    */
-  tagline: 'Ass. Information Security Analyst @ WorldLink Communications',
+  tagline: 'Assistant Information Security Analyst, WorldLink Communications',
 
   /* ─────────────────────────────────────────────────────
      CONTACT
      ─────────────────────────────────────────────────── */
   email:        'me@raahul.com.np',
+  altEmail:     'khanalrahul79@gmail.com',
+  languages:    'English, Nepali, Hindi',
   phone:        '+977-9863786408',
   location:     'Kalanki, Kathmandu, Nepal',
 
@@ -52,7 +54,7 @@ const SITE_CONFIG = {
    * Replace assets/photo.png with your own square photo (400×400 px recommended).
    * See assets/README.md for details.
    */
-  photoUrl: 'assets/photo.png',
+  photoUrl: 'assets/photo.jpg',
 
   /** Alt text for your profile photo — use your full name. */
   photoAlt: 'Rahul Khanal',
@@ -89,7 +91,7 @@ const SITE_CONFIG = {
    * Certificates section only when individual certFile paths are empty.
    * Set to '' to hide the fallback Drive button entirely.
    */
-  certFolderUrl: 'https://drive.google.com/drive/folders/1bjxDEM58E4F5f_LnwyMKEfm-9x50mqsR?usp=drive_link',
+  certFolderUrl: '',
 
   /* ─────────────────────────────────────────────────────
      NAVBAR
@@ -127,17 +129,17 @@ const SITE_CONFIG = {
    * Add, remove, or rename as needed.
    */
   contactSubjects: [
-    'Job Opportunity',
-    'Security Consultation',
+    'Job opportunity',
+    'Study or research',
     'Collaboration',
-    'General Inquiry',
+    'Something else',
   ],
 
   /* ─────────────────────────────────────────────────────
      FOOTER
      ─────────────────────────────────────────────────── */
   /** Decorative tag displayed at the bottom of the footer. */
-  footerTagline: '</secure_the_world>',
+  footerTagline: '',
 
   /* ─────────────────────────────────────────────────────
      SEO / META TAGS
@@ -149,12 +151,11 @@ const SITE_CONFIG = {
     title:
       'Rahul Khanal | Information Security Analyst',
     description:
-      'Rahul Khanal — Information Security Analyst at WorldLink Communications. ' +
-      'Skilled in system administration, SIEM, network security, and vulnerability ' +
-      'assessment — Kathmandu, Nepal.',
+      'Rahul Khanal, Assistant Information Security Analyst at WorldLink Communications, Kathmandu. ' +
+      'Active Directory, SIEM monitoring, vulnerability management and NTA compliance.',
     keywords:
       'Rahul Khanal, information security analyst, cybersecurity, Nepal, ' +
-      'WorldLink Communications, system administration, network security, SIEM, ELK stack, Docker',
+      'WorldLink Communications, Active Directory, SIEM, Wazuh, vulnerability management',
     /**
      * Absolute URL to a preview image for social sharing (LinkedIn, Twitter/X, etc.).
      * MUST be an absolute URL — relative paths don't work for OG tags.

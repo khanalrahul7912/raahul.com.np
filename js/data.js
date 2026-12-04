@@ -26,17 +26,15 @@
 const HERO = {
   /** Plain-text description shown below the terminal prompt. */
   description:
-    'Cybersecurity professional with hands-on experience in information security, ' +
-    'system administration, and network operations at WorldLink Communications. ' +
-    'Passionate about defending networks, monitoring threats, and advancing into ' +
-    'penetration testing and advanced security practices.',
+    'I look after identity, monitoring and vulnerability work on the security team at one of ' +
+    'Nepal\'s largest ISPs, and help the server team with Linux, Xen and day-to-day operations.',
 
   /** Stats counters shown in the hero. target = number, suffix = unit string. */
   stats: [
-    { target: 3,  suffix: '+ yrs', label: 'Experience' },
-    { target: 25, suffix: '+',     label: 'Team Led'   },
-    { target: 7,  suffix: '',      label: 'Courses'    },
-    { target: 3,  suffix: ' yrs',  label: 'Tutoring'   },
+    { target: 4,    suffix: '+ yrs', label: 'In IT & ISP Ops' },
+    { target: 2,    suffix: '+ yrs', label: 'In InfoSec'      },
+    { target: 5000, suffix: '+',     label: 'AD Users Managed' },
+    { target: 25,   suffix: '+',     label: 'Team Led'        },
   ],
 };
 
@@ -46,9 +44,9 @@ const HERO = {
 ───────────────────────────────────────────────────── */
 const TYPEWRITER_PHRASES = [
   'Information Security Analyst',
-  'System Administrator & DevOps',
-  'Aspiring Penetration Tester',
-  'Network Security Professional',
+  'Defensive Security & SIEM',
+  'Linux & Active Directory Admin',
+  'Vulnerability Management & Compliance',
 ];
 
 /* ─────────────────────────────────────────────────────
@@ -61,18 +59,20 @@ const ABOUT = {
    * Each string is one paragraph.
    */
   intro: [
-    'I\'m <strong>Rahul Khanal</strong>, an enthusiastic cybersecurity professional ' +
-    'currently working as <strong>Asst. Information Security Analyst at WorldLink ' +
-    'Communications</strong>, Kathmandu, Nepal. I bring hands-on experience in system ' +
-    'administration, network operations, and security monitoring with a strong drive ' +
-    'to specialise in offensive and defensive security.',
+    'Most of my day goes to Active Directory and Group Policy for about 5,000 staff accounts, ' +
+    'Wazuh and Guardsix alerts, OpenVAS and Nessus scans across 100+ servers, and CIS hardening. ' +
+    'I have worked on two external and four internal NTA audit cycles, and I also take server team ' +
+    'work: Linux, Xen clusters, physical servers, firewall rules and DNS.',
 
-    'My career journey at WorldLink spans from customer service to L2 network ' +
-    'monitoring and now information security — giving me a unique end-to-end ' +
-    'perspective on both operations and the security posture of a large-scale ISP.',
+    'I started at WorldLink in March 2022 on the support desk, hired through its vendor Kalash ' +
+    'Services. I became a team leader, moved to L2 network monitoring, and joined the information ' +
+    'security team in January 2025. In 2026 I was part of the team that moved WorldLink\'s servers ' +
+    'and services to another data centre, and received a Token of Recognition for it.',
 
-    'I hold a <strong>BCA degree (Pokhara University)</strong> and have completed ' +
-    'specialised training in Cyber Security, AI/ML, and full-stack web development.',
+    'Outside WorldLink I work part-time as a technical officer at ' +
+    '<a href="https://tech.nepodium.com">Podium Technology</a>, a small IT services startup. ' +
+    'I have a BCA from Pokhara University. I am now learning the basics of penetration testing, ' +
+    'mainly to understand the attacks I defend against.',
   ],
 
   /**
@@ -82,7 +82,8 @@ const ABOUT = {
    */
   terminalLines: [
     { cmd: '$ whoami',             output: 'Rahul Khanal — Information Security Analyst' },
-    { cmd: '$ cat interests.txt',  output: 'InfoSec | SysAdmin | DevOps | Pentest | Network Security' },
+    { cmd: '$ cat focus.txt',      output: 'Defensive Security | IAM | SIEM | Compliance | SysAdmin' },
+    { cmd: '$ cat learning.txt',   output: 'Penetration testing fundamentals' },
     { cmd: '$ cat location.txt',   output: 'Kalanki, Kathmandu, Nepal 🇳🇵' },
     { cmd: '$ echo $STATUS',       output: 'Open for opportunities ✓', className: 't-success' },
   ],
@@ -92,8 +93,8 @@ const ABOUT = {
    * Plain text only.
    */
   tags: [
-    'Linux', 'Docker', 'ELK Stack', 'SIEM', 'Active Directory',
-    'Python', 'Laravel', 'Network Security', 'Vulnerability Assessment', 'Team Leadership',
+    'Active Directory', 'Group Policy', 'Wazuh', 'Guardsix SIEM', 'OpenVAS / Nessus',
+    'CIS Hardening', 'Linux', 'Xen', 'NTA Compliance', 'Team Leadership',
   ],
 };
 
@@ -123,192 +124,161 @@ const EXPERIENCE = [
     color: '#0060AF',
     logoUrl: 'assets/logos/worldlink.svg',
     type: 'Full-time',
-    duration: '2 yrs 6 mos',
-    startDate: '2023-09',   /* ← enables dynamic company-total duration */
-    location: 'Lalitpur, Nepal',
+    duration: '4 yrs 9 mos',
+    startDate: '2022-03',   /* ← enables dynamic company-total duration */
+    location: 'Jawalakhel, Lalitpur, Nepal',
     url: 'https://worldlink.com.np',
     roles: [
       {
-        title: 'Ass. Information Security Analyst',
-        period: 'Jan 2025 – Present',
-        duration: '1 yr 2 mos',
-        startDate: '2025-01',   /* ← enables dynamic role duration */
+        title: 'Assistant Information Security Analyst',
+        period: 'Jan 2026 – Present',
+        duration: '1 yr',
+        startDate: '2026-01',   /* ← enables dynamic role duration */
         location: 'Jawalakhel, Lalitpur · On-site',
         current: true,
         description:
-          'Working as Assistant Information Security Analyst in the security team at ' +
-          "Nepal's leading internet service provider, supporting senior analysts in " +
-          'monitoring, vulnerability management, and compliance activities.',
+          'Information security team, with regular server team duties.',
         responsibilities: [
-          'Access Management: Manage user access controls and permissions within systems.',
-          'Data Security: Ensure sensitive data is encrypted and properly handled during transit and storage.',
-          'System Security: Ensure proper system security with regular configuration updates and patches.',
-          'Vulnerability Scanning: Perform routine scans of systems, logs and applications; review & report findings to senior analyst.',
-          'Support: Assist in developing and updating security policies and procedures.',
-          'Compliance: Collaborate on audits and compliance checks as needed.',
-          'Incident Documentation: Maintain records of incidents and troubleshooting steps.',
-          'Security Incident Documentation: Document security breaches and assess the potential impact.',
+          'Manage Active Directory and Group Policy for 5,000+ users, including access requests and permissions. Also Microsoft Entra ID and Exchange (ECP).',
+          'Built a Flask web app that HR and administrators use to create and manage AD user accounts.',
+          'Monitor alerts in Wazuh (100+ endpoints) and Guardsix (formerly LogPoint) SIEM.',
+          'Run OpenVAS and Nessus scans on 100+ servers, triage the findings and follow up on patching. Use an AI agent to automate routine checks and look up fixes.',
+          'Harden Linux and Windows servers to CIS benchmarks.',
+          'Worked on NTA (Nepal Telecommunications Authority) audit reports and evidence for 2 external and 4+ internal audit cycles. Help draft technical security policies aligned with ISO 27001.',
+          'Part of the team that migrated WorldLink\'s servers and services to another data centre; received a Token of Recognition (Aug 2026).',
+          'Server team: physical server installation and RAM/CPU/storage upgrades, Xen HA clusters, Linux troubleshooting, Palo Alto security rules, Imperva WAF, nginx/cPanel hosting, Cloudflare DNS and Extreme switch VLAN/port changes.',
         ],
-        tags: ['Information Security', 'System Administration', 'Access Management', 'Vulnerability Scanning', 'SIEM', 'Active Directory', 'Linux', 'Docker'],
+        tags: ['Active Directory', 'Group Policy', 'Wazuh', 'Guardsix SIEM', 'OpenVAS', 'Nessus', 'CIS Benchmarks', 'Linux', 'Xen', 'NTA Compliance'],
       },
       {
-        title: 'Team Leader (L2 & Monitoring)',
-        period: 'Sep 2023 – Feb 2025',
-        duration: '1 yr 6 mos',
-        location: 'Lalitpur District, Nepal',
+        title: 'Junior Information Security Analyst',
+        period: 'Jan 2025 – Jan 2026',
+        duration: '1 yr',
+        location: 'Jawalakhel, Lalitpur · On-site',
         current: false,
         description:
-          'Led the L2 and monitoring team overseeing OLT/GPON network infrastructure, ' +
-          'outage management, and nationwide coordination at WorldLink Communications.',
+          'Joined the security team from network operations and learned the work on the job.',
         responsibilities: [
-          'Proactively monitor OLT, Master, and Distribution outages and take necessary actions.',
-          'Assign outages to the respective branch ONM team members.',
-          'Coordinate with nationwide ONM teams for OLT, GPON, and MS/DS-related issues.',
-          'Collaborate with phone and field support staff for L2 troubleshooting.',
-          'Escalate unresolved technical issues to NOC, Server, and Programming teams.',
-          'Notify affected customers via SMS, FCM, and Emails with timely updates.',
-          'Maintain daily reports on tasks performed and assist with documentation.',
+          'Managed AD user accounts, group memberships and GPOs.',
+          'Ran scheduled vulnerability scans and reported findings to the senior analyst.',
+          'Documented incidents and troubleshooting steps; supported audits and policy updates.',
+          'Supported the server team with Linux and Windows administration, mail, web and DNS.',
         ],
-        tags: ['Network Monitoring', 'OLT', 'GPON', 'L2 Troubleshooting', 'Problem Solving', 'Team Coordination', 'NOC'],
+        tags: ['Access Management', 'Vulnerability Scanning', 'Linux', 'Windows Server', 'Documentation'],
+      },
+      {
+        title: 'Team Leader – L2 Support & Retail Monitoring',
+        period: 'Sep 2023 – Jan 2025',
+        duration: '1 yr 5 mos',
+        location: 'Lalitpur, Nepal',
+        current: false,
+        description:
+          'Led L2 support and monitoring of OLT/GPON outages with nationwide operations teams.',
+        responsibilities: [
+          'Monitored OLT, master and distribution outages and assigned them to branch ONM teams.',
+          'Coordinated with nationwide ONM teams on OLT, GPON and MS/DS issues; escalated to NOC, server and programming teams.',
+          'Kept affected customers updated by SMS, push notification and email; maintained daily reports.',
+        ],
+        tags: ['Network Monitoring', 'OLT / GPON', 'L2 Troubleshooting', 'Incident Coordination', 'Team Leadership'],
+      },
+      {
+        title: 'Team Leader – WorldLink Support',
+        period: 'Feb 2023 – Sep 2023',
+        duration: '8 mos',
+        location: 'Lalitpur, Nepal',
+        current: false,
+        description:
+          'Employed through Kalash Services Pvt. Ltd., WorldLink\'s outsourced support vendor. ' +
+          'Led a team of 25–30 representatives handling WorldLink customer support.',
+        responsibilities: [
+          'Coached the team on technical and soft skills to meet daily, weekly and monthly KPIs.',
+          'Escalated mass technical issues to the L2 team and gave product retraining where needed.',
+        ],
+        tags: ['Team Leadership', 'Coaching', 'KPI Management', 'Technical Support'],
+      },
+      {
+        title: 'IT Support Representative (L1)',
+        period: 'Mar 2022 – Feb 2023',
+        duration: '11 mos',
+        location: 'Lalitpur, Nepal · Hybrid',
+        current: false,
+        description:
+          'Employed through Kalash Services Pvt. Ltd., WorldLink\'s outsourced support vendor. ' +
+          'Inbound technical and customer support for WorldLink internet subscribers.',
+        responsibilities: [
+          'Resolved internet connectivity and service issues by phone; escalated unresolved cases.',
+          'Mentored newly hired agents.',
+        ],
+        tags: ['Technical Support', 'Internet Troubleshooting', 'Customer Service'],
       },
     ],
   },
   {
-    company: 'Kalash Services Pvt. Ltd.',
-    logo: 'KS',
-    color: '#6366f1',
-    logoUrl: 'assets/logos/kalash.svg',
-    type: 'Full-time',
-    duration: '1 yr 7 mos',
-    location: 'Lalitpur District, Nepal',
+    company: 'Podium Technology',
+    logo: 'PT',
+    color: '#7c3aed',
+    type: 'Part-time',
+    duration: '2 mos',
+    startDate: '2026-10',
+    location: 'Kathmandu, Nepal · Sydney, Australia',
+    url: 'https://tech.nepodium.com',
+    roles: [
+      {
+        title: 'Technical Officer (part-time)',
+        period: 'Oct 2026 – Present',
+        duration: '2 mos',
+        startDate: '2026-10',
+        location: 'Kathmandu · Remote',
+        current: true,
+        description:
+          'Part-time technical role at a small IT services startup (websites, hosting, email, IT support).',
+        responsibilities: [
+          'Handle technical work and manage regular day-to-day operations.',
+          'Build internal tools for the business: CRM, ERP, LMS and a bulk-mail system.',
+          'Look after hosting, domains, email and security basics for client sites.',
+        ],
+        tags: ['Operations', 'Python', 'Web Hosting', 'Internal Tools'],
+      },
+    ],
+  },
+  {
+    company: 'Earlier experience',
+    logo: '…',
+    color: '#64748b',
+    type: 'Part-time / Full-time',
+    duration: '2018 – 2021',
+    location: 'Kathmandu, Nepal',
     url: '#',
     roles: [
       {
-        title: 'Team Leader for WorldLink Support',
-        period: 'Oct 2022 – Sep 2023',
-        duration: '1 yr',
-        location: 'Lalitpur District, Nepal',
+        title: 'Part-Time Math & Science Tutor (self-employed)',
+        period: 'Aug 2018 – Aug 2021',
+        duration: '3 yrs',
+        location: 'Kathmandu, Nepal',
         current: false,
-        description:
-          'Led and managed a team of 25–30 customer support representatives delivering ' +
-          'WorldLink Communications support services, ensuring KPI targets and quality standards were met.',
-        responsibilities: [
-          'Lead and coach team members of 25–30 on technical and soft skills to reach targeted KPIs and competencies.',
-          'Monitor productivity and performance of every individual — daily, weekly, and monthly.',
-          'Identify technical issues and escalate to the L2 team during the shift.',
-          'Responsible for the overall productivity and performance of the team.',
-          'Evaluate team performance and provide constructive feedback.',
-          'Provide product-related retraining based on the needs of individual team members.',
-          'Lead, motivate, and coach the team to ensure quality service delivery exceeding Company expectations.',
-        ],
-        tags: ['Team Leadership', 'Leadership', 'Performance Management', 'Coaching', 'KPI Management', 'Technical Support'],
+        description: 'Tutored SEE (Grade 10) and lower-level students in mathematics and science.',
+        responsibilities: [],
+        tags: ['Teaching', 'Mentoring'],
       },
       {
-        title: 'CSR / ITSR — WorldLink Communications',
-        period: 'Mar 2022 – Sep 2022',
-        duration: '7 mos',
-        location: 'Lalitpur District, Nepal · Hybrid',
-        current: false,
-        description:
-          'Customer Service and IT Support Representative providing inbound technical support ' +
-          'and customer service for WorldLink Communications subscribers.',
-        responsibilities: [
-          'Manage inbound calls and give technical support as well as respond to non-technical queries.',
-          'Handle customer inquiries and provide accurate, valid, and complete information using the right methods/tools.',
-          'Handle customer complaints; determine possible causes and provide appropriate solutions within time limits.',
-          'Refer unresolved customer grievances to designated departments for further investigation.',
-          'Keep records of customer interactions — inquiries, complaints, comments, and actions taken.',
-          'Build sustainable relationships and trust with customers through open and interactive communication.',
-          'Guide and provide mentorship to newly hired agents.',
-          'Follow communication procedures, guidelines, and policies.',
-        ],
-        tags: ['Customer Service', 'Internet Troubleshooting', 'Soft Skills', 'Communication', 'Technical Support'],
-      },
-    ],
-  },
-  {
-    company: 'Woodapple Hotel and Spa',
-    logo: 'WA',
-    color: '#d97706',
-    logoUrl: 'assets/logos/woodapple.svg',
-    type: 'Full-time',
-    duration: '1 yr 2 mos',
-    location: 'Kathmandu, Nepal',
-    url: 'https://www.hotelwoodapple.com',
-    roles: [
-      {
-        title: 'Customer Service Representative',
+        title: 'Waiter – Woodapple Hotel',
         period: 'Jul 2020 – Aug 2021',
         duration: '1 yr 2 mos',
         location: 'Kathmandu, Nepal',
         current: false,
-        description:
-          'Gained valuable hospitality management skills and international cultural awareness ' +
-          'while serving international guests from all over the world.',
-        responsibilities: [
-          'Serve international guests from diverse cultural backgrounds with excellent hospitality.',
-          'Manage front desk operations, check-ins, check-outs, and reservations.',
-          'Handle guest inquiries, requests, and feedback ensuring high satisfaction.',
-          'Coordinate with housekeeping and other departments for seamless guest experience.',
-        ],
-        tags: ['Hospitality', 'Customer Service', 'Front Desk', 'International Relations'],
+        description: 'Served international guests in the cafeteria and dining hall.',
+        responsibilities: [],
+        tags: ['Customer Service'],
       },
-    ],
-  },
-  {
-    company: 'Self-employed',
-    logo: '✏',
-    color: '#10b981',
-    logoUrl: 'assets/logos/self.svg',
-    type: 'Part-time',
-    duration: '3 yrs 1 mo',
-    location: 'Kathmandu, Nepal',
-    url: '#',
-    roles: [
       {
-        title: 'Part-Time Math & Science Tutor',
-        period: 'Aug 2018 – Aug 2021',
-        duration: '3 yrs 1 mo',
-        location: 'Kathmandu, Nepal',
-        current: false,
-        description:
-          'Worked as a part-time tutor for students preparing for SEE (Grade 10) and below, ' +
-          'providing instruction in mathematics and science.',
-        responsibilities: [
-          'Provide personalised instruction in mathematics and science for SEE-level and below students.',
-          'Develop lesson plans and teaching materials tailored to individual learning needs.',
-          'Monitor student progress and provide constructive feedback.',
-          'Prepare students for examinations and build subject confidence.',
-        ],
-        tags: ['Teaching', 'Mentoring', 'Mathematics', 'Science', 'Communication'],
-      },
-    ],
-  },
-  {
-    company: 'HariOm Emporium',
-    logo: 'HE',
-    color: '#ef4444',
-    logoUrl: 'assets/logos/hariom.svg',
-    type: 'Full-time',
-    duration: '1 yr 3 mos',
-    location: 'New Road, Kathmandu, Nepal',
-    url: '#',
-    roles: [
-      {
-        title: 'Field Sales Representative',
+        title: 'Field Sales Representative – HariOm Emporium',
         period: 'May 2019 – Jul 2020',
         duration: '1 yr 3 mos',
-        location: 'New Road, Kathmandu · On-site',
+        location: 'New Road, Kathmandu',
         current: false,
-        description:
-          'Obtained wholesale marketing & sales skills through interactions with retailers across various districts of Nepal.',
-        responsibilities: [
-          'Obtain wholesale marketing & sales skills through interactions with retailers.',
-          'Visit and interact with retail clothing stores across various districts of Nepal.',
-          'Build strong customer relationships and drive product sales.',
-          'Develop understanding of the sales market through field engagement.',
-        ],
-        tags: ['Sales', 'Field Sales', 'Customer Relations', 'Marketing', 'Business Development'],
+        description: 'Visited wholesale clothing clients across several districts of Nepal.',
+        responsibilities: [],
+        tags: ['Sales', 'Customer Relations'],
       },
     ],
   },
@@ -320,45 +290,45 @@ const EXPERIENCE = [
 const SKILLS = [
   {
     icon: '🛡️',
-    title: 'Information Security',
-    sub: 'Defense | SIEM | Compliance',
-    items: ['SIEM Operations', 'Active Directory', 'Log Analysis', 'Threat Monitoring', 'Incident Response', 'Access Management', 'Data Security', 'Compliance & Audit', 'Security Policy'],
+    title: 'Security Operations',
+    sub: 'Monitoring | Vulnerability Management',
+    items: ['Wazuh (100+ endpoints)', 'Guardsix (LogPoint) SIEM', 'OpenVAS', 'Nessus', 'Vulnerability Triage & Patch Tracking', 'CIS Benchmark Hardening', 'Incident Documentation'],
   },
   {
-    icon: '🔐',
-    title: 'Penetration Testing & Vulnerability Assessment',
-    sub: 'Offensive | Assessment | Tooling',
-    items: ['Vulnerability Assessment', 'Penetration Testing', 'OpenVAS', 'Nessus', 'Burp Suite', 'Metasploit', 'Nmap', 'OWASP Top 10', 'Exploitation Techniques', 'Reporting'],
+    icon: '🔑',
+    title: 'Identity & Access',
+    sub: 'Directory | Mail',
+    items: ['Active Directory', 'Group Policy', 'Access Management (5,000+ users)', 'Microsoft Entra ID (basic)', 'Exchange (ECP)'],
   },
   {
-    icon: '🐍',
-    title: 'Programming & Automation',
-    sub: 'Scripting | Task Automation',
-    items: ['Python', 'Bash / Shell', 'PowerShell', 'PHP', 'SQL', 'C++', 'Automation Scripts', 'Cron Jobs'],
-  },
-  {
-    icon: '💻',
-    title: 'Web Development',
-    sub: 'Full Stack | Frameworks',
-    items: ['Laravel (PHP)', 'Django (Python)', 'HTML / CSS', 'JavaScript', 'MySQL / SQL', 'REST APIs', 'Git', 'C++'],
-  },
-  {
-    icon: '🤝',
-    title: 'Leadership & Soft Skills',
-    sub: 'Team Management | Communication',
-    items: ['Team Leadership (25–30)', 'Customer Service', 'Problem Solving', 'Mentoring', 'Communication', 'Adaptability', 'Composure Under Pressure', 'R&D Interest'],
+    icon: '📋',
+    title: 'Governance & Compliance',
+    sub: 'Audit | Policy',
+    items: ['NTA Audits (2 external, 4+ internal)', 'ISO 27001-aligned Policies', 'Technical Security Policy Drafting'],
   },
   {
     icon: '🖥️',
-    title: 'System Administration',
-    sub: 'Linux | Automation | Monitoring',
-    items: ['Linux (Ubuntu/CentOS)', 'Bash Scripting', 'Python Scripting', 'PowerShell', 'Docker', 'Nagios', 'Grafana', 'Prometheus', 'Cacti', 'ELK Stack'],
+    title: 'Systems & Infrastructure',
+    sub: 'Linux | Virtualisation | Hosting',
+    items: ['Linux Server Administration', 'Xen Hypervisor (HA clusters)', 'Physical Servers (install & upgrades)', 'nginx', 'cPanel', 'Cloudflare DNS', 'MySQL (queries)'],
   },
   {
     icon: '🌐',
-    title: 'Networking',
-    sub: 'ISP-Level | Monitoring',
-    items: ['TCP/IP', 'OLT / BRAS', 'GPON', 'Uplink Networks', 'Network Monitoring', 'Troubleshooting', 'DNS / DHCP', 'Firewall Config'],
+    title: 'Network & Perimeter',
+    sub: 'Firewall | WAF | Switching',
+    items: ['Palo Alto Security Rules', 'Imperva WAF', 'Extreme Switches (VLAN, ports, FDB)', 'tcpdump', 'TCP/IP', 'OLT / GPON (ISP ops)'],
+  },
+  {
+    icon: '⌨️',
+    title: 'Scripting & Development',
+    sub: 'Automation | Internal Tools',
+    items: ['Bash', 'PowerShell (basic)', 'Python (Flask)', 'PHP (Laravel)', 'Git', 'vim / tmux', 'AI-assisted Automation'],
+  },
+  {
+    icon: '🤝',
+    title: 'Leadership',
+    sub: 'Teams | Operations',
+    items: ['Team Leadership (25–30)', 'Coaching', 'Incident Coordination'],
   },
 ];
 
@@ -373,64 +343,36 @@ const SKILLS = [
    To add a new tool: copy a line and fill in the fields.
 ───────────────────────────────────────────────────── */
 const TOOLS = [
-  // ── SIEM & Monitoring ──────────────────────────────
-  { name: 'ELK Stack',    si: 'elasticsearch',  color: '00bfb3', abbr: 'EL' },
-  { name: 'Splunk',       si: 'splunk',          color: 'ff6600', abbr: 'SP' },
+  // ── Security ──────────────────────────────────────
   { name: 'Wazuh',        si: '',                color: '005571', abbr: 'WZ', emoji: '🛡️' },
-  { name: 'Grafana',      si: 'grafana',         color: 'F46800', abbr: 'GR' },
-  { name: 'Prometheus',   si: 'prometheus',      color: 'E6522C', abbr: 'PR' },
-  { name: 'Nagios',       si: '',                color: '26a269', abbr: 'NG', emoji: '📡' },
-  { name: 'Cacti',        si: '',                color: '5a7e3a', abbr: 'CA', emoji: '📉' },
-
-  // ── Vulnerability Assessment ────────────────────────
+  { name: 'Guardsix SIEM', si: '',               color: '1f6feb', abbr: 'GS', emoji: '📊' },
   { name: 'Nessus',       si: 'tenable',         color: '00b4e6', abbr: 'NS' },
   { name: 'OpenVAS',      si: '',                color: '2e8b57', abbr: 'OV', emoji: '🔍' },
-  { name: 'Nuclei',       si: '',                color: '9c59ff', abbr: 'NU', emoji: '🏹' },
-  { name: 'OWASP ZAP',   si: 'owasp',           color: '00A4E4', abbr: 'ZA' },
-  { name: 'Nikto',        si: '',                color: 'f59e0b', abbr: 'NK', emoji: '🦊' },
-  { name: 'Nmap',         si: '',                color: '4b8bbe', abbr: 'NM', emoji: '🗺️' },
-
-  // ── Network Security ──────────────────────────────
   { name: 'Palo Alto',    si: 'paloaltonetworks', color: 'FA582C', abbr: 'PA' },
-  { name: 'Cisco Meraki', si: 'cisco',            color: '1BA0D7', abbr: 'CM' },
-  { name: 'Imperva WAF',  si: '',                 color: '0070C0', abbr: 'IW', emoji: '🔒' },
-  { name: 'Wireshark',    si: '',                color: '1679a7', abbr: 'WS', emoji: '🔎' },
-  { name: 'tcpdump',      si: '',                color: '4e9a06', abbr: 'TC', emoji: '📦' },
-  { name: 'Snort',        si: '',                color: 'd73527', abbr: 'SN', emoji: '🐷' },
-  { name: 'Suricata',     si: '',                color: 'f97316', abbr: 'SU', emoji: '🌊' },
+  { name: 'Imperva WAF',  si: '',                color: '0070C0', abbr: 'IW', emoji: '🔒' },
+  { name: 'Cloudflare',   si: 'cloudflare',      color: 'F38020', abbr: 'CF' },
 
-  // ── Pentest & Exploitation ─────────────────────────
-  { name: 'Burp Suite',   si: '',                color: 'ff7139', abbr: 'BS', emoji: '🕷️' },
-  { name: 'Metasploit',   si: '',                color: '2563eb', abbr: 'MS', emoji: '💥' },
-  { name: 'SQLmap',       si: '',                color: 'a21caf', abbr: 'SQ', emoji: '🧵' },
-  { name: 'Hydra',        si: '',                color: '7c3aed', abbr: 'HY', emoji: '🐙' },
-  { name: 'John the Ripper', si: '',              color: 'dc2626', abbr: 'JR', emoji: '🔑' },
-  { name: 'Hashcat',      si: '',                color: '0891b2', abbr: 'HC', emoji: '🔐' },
-  { name: 'Aircrack-ng',  si: '',                color: '16a34a', abbr: 'AC', emoji: '📶' },
-
-  // ── OSINT & Recon ─────────────────────────────────
-  { name: 'Shodan',       si: '',                color: 'dc2626', abbr: 'SH', emoji: '🔭' },
-  { name: 'Maltego',      si: '',                color: '7c3aed', abbr: 'MT', emoji: '🧲' },
-  { name: 'FFUF',         si: '',                color: '2563eb', abbr: 'FF', emoji: '🦅' },
-  { name: 'Gobuster',     si: '',                color: '059669', abbr: 'GB', emoji: '🌐' },
-
-  // ── Forensics ─────────────────────────────────────
-  { name: 'Volatility',   si: '',                color: '0284c7', abbr: 'VL', emoji: '🔬' },
-  { name: 'Autopsy',      si: '',                color: '6b21a8', abbr: 'AU', emoji: '🧬' },
-
-  // ── OS & Infrastructure ────────────────────────────
-  { name: 'Kali Linux',   si: 'kalilinux',       color: '557C94', abbr: 'KL' },
-  { name: 'Docker',       si: 'docker',          color: '2496ED', abbr: 'DK' },
+  // ── Identity & Mail ───────────────────────────────
   { name: 'Active Directory', si: 'windows',     color: '0078D4', abbr: 'AD' },
-  { name: 'VirtualBox',   si: 'virtualbox',      color: '183A61', abbr: 'VB' },
+  { name: 'Microsoft Entra ID', si: '',          color: '0078D4', abbr: 'EN', emoji: '🔑' },
+  { name: 'Exchange',     si: '',                color: '0078D4', abbr: 'EX', emoji: '✉️' },
 
-  // ── Development ───────────────────────────────────
-  { name: 'Python',       si: 'python',          color: '3776AB', abbr: 'PY' },
-  { name: 'Bash / Shell', si: 'gnubash',         color: '4EAA25', abbr: 'SH' },
+  // ── Systems ───────────────────────────────────────
+  { name: 'Linux',        si: 'linux',           color: 'FCC624', abbr: 'LX' },
+  { name: 'Xen',          si: '',                color: 'e11d48', abbr: 'XN', emoji: '🗄️' },
+  { name: 'nginx',        si: 'nginx',           color: '009639', abbr: 'NX' },
+  { name: 'cPanel',       si: 'cpanel',          color: 'FF6C2C', abbr: 'CP' },
+  { name: 'MySQL',        si: 'mysql',           color: '4479A1', abbr: 'MY' },
+  { name: 'tcpdump',      si: '',                color: '4e9a06', abbr: 'TC', emoji: '📦' },
+  { name: 'Extreme Switches', si: '',            color: '7c3aed', abbr: 'XS', emoji: '🔀' },
+
+  // ── Scripting & Dev ───────────────────────────────
+  { name: 'Bash',         si: 'gnubash',         color: '4EAA25', abbr: 'SH' },
   { name: 'PowerShell',   si: 'powershell',      color: '5391FE', abbr: 'PS' },
+  { name: 'Python',       si: 'python',          color: '3776AB', abbr: 'PY' },
   { name: 'Laravel',      si: 'laravel',         color: 'FF2D20', abbr: 'LV' },
-  { name: 'Django',       si: 'django',          color: '44B78B', abbr: 'DJ' },
   { name: 'Git / GitHub', si: 'git',             color: 'F05032', abbr: 'GT' },
+  { name: 'Vim',          si: 'vim',             color: '019733', abbr: 'VI' },
 ];
 
 /* ─────────────────────────────────────────────────────
@@ -439,12 +381,12 @@ const TOOLS = [
 const EDUCATION = [
   {
     emoji: '🎓',
-    degree: 'Bachelor of Computer Applications (BCA)',
+    degree: 'Bachelor of Computer Application (BCA)',
     school: 'Pokhara University',
     detail: 'Nepal College of Information Technology (NCIT), Lalitpur',
-    period: 'Completed — Convocated ✓',
+    period: '2021 – 2025',
     status: 'completed',
-    statusLabel: '✓ Completed & Convocated',
+    statusLabel: '✓ Completed',
     logoAbbr: 'PU',
     logoColor: '#8B0000',
     logoUrl: 'assets/logos/pokhara-university.svg',
@@ -467,81 +409,70 @@ const EDUCATION = [
 
 /* ─────────────────────────────────────────────────────
    TRAINING
+   certFile: real certificate PDF in assets/certificates/ ('' = no button)
 ───────────────────────────────────────────────────── */
 const TRAINING = [
   {
-    icon: '🔒',
-    name: 'Cyber Security',
-    issuer: 'Islington College — Organized by Kathmandu Metro',
-    duration: '100 hours',
-    year: '2023',
-    /**
-     * ✏️ Local certificate file path (takes priority over certDriveId).
-     * Place the PDF in assets/certificates/ and set the filename here.
-     * Example: certFile: 'assets/certificates/certificate-cybersecurity.pdf'
-     * See assets/certificates/README.md for details.
-     */
-    certFile: 'assets/certificates/certificate-cybersecurity.pdf',
-    /**
-     * ✏️ Google Drive file ID for this certificate (used if certFile is empty).
-     * Find the ID in the file's share URL:
-     *   https://drive.google.com/file/d/FILE_ID_HERE/view
-     * Leave as '' to show a "View in Drive" folder link instead.
-     */
+    icon: '🌐',
+    name: 'Network Security Workshop (hands-on labs)',
+    issuer: 'npNOG with APNIC and ICANN',
+    duration: '',
+    year: '2026',
+    certFile: '',
+    certDriveId: '',
+  },
+  {
+    icon: '🧪',
+    name: 'Ethical Hacker (34 labs, intermediate)',
+    issuer: 'Cisco Networking Academy',
+    duration: '70 hours',
+    year: '2026',
+    certFile: '',
+    certDriveId: '',
+  },
+  {
+    icon: '🛡️',
+    name: 'Cyber Security Defensive (IDS/IPS)',
+    issuer: 'CodeIT',
+    duration: '',
+    year: '2025',
+    certFile: '',
     certDriveId: '',
   },
   {
     icon: '🤖',
-    name: 'Artificial Intelligence & Machine Learning',
-    issuer: 'Omdena Academy — Organized by National Innovation Center',
-    duration: '6 Months',
-    year: '2023',
-    certFile: 'assets/certificates/certificate-ai-ml.pdf',
+    name: 'Foundational Data Science & Machine Learning',
+    issuer: 'Omdena Academy with National Innovation Center, Nepal',
+    duration: '6 months',
+    year: '2025',
+    certFile: '',
+    certDriveId: '',
+  },
+  {
+    icon: '🔒',
+    name: 'Cyber Security',
+    issuer: 'Kathmandu Metropolitan City (SEEP)',
+    duration: '100 hours',
+    year: '2025',
+    certFile: 'assets/certificates/certificate-kmc-cybersecurity.pdf',
+    certDriveId: '',
+  },
+  {
+    icon: '📘',
+    name: 'Introduction to Cybersecurity',
+    issuer: 'Cisco Networking Academy',
+    duration: '',
+    year: '2025',
+    certFile: 'assets/certificates/certificate-cisco-intro-cybersecurity.pdf',
     certDriveId: '',
   },
   {
     icon: '🌿',
     name: 'Full Stack Web Development (Laravel)',
-    issuer: 'Laravel Framework Training',
-    duration: '1 Month',
-    year: '2023',
+    issuer: 'CodeIT',
+    duration: '1 month',
+    year: '2025',
     certFile: 'assets/certificates/certificate-laravel.pdf',
-    certDriveId: '',
-  },
-  {
-    icon: '🐍',
-    name: 'Django Framework',
-    issuer: 'Python-Django Full Stack Web Applications',
-    duration: '15 Days',
-    year: '2023',
-    certFile: 'assets/certificates/certificate-django.pdf',
-    certDriveId: '',
-  },
-  {
-    icon: '🖥️',
-    name: 'Advanced Computer Training',
-    issuer: 'Touch Typing, Office Packages, Software & Hardware',
-    duration: '3 Months',
-    year: '2022',
-    certFile: 'assets/certificates/certificate-computer-training.pdf',
-    certDriveId: '',
-  },
-  {
-    icon: '⚡',
-    name: 'Basic Electrical Training',
-    issuer: 'Electrical Components & House Wiring',
-    duration: '15 Days',
-    year: '2022',
-    certFile: 'assets/certificates/certificate-electrical.pdf',
-    certDriveId: '',
-  },
-  {
-    icon: '🚀',
-    name: 'Advanced Technopreneurship Course',
-    issuer: 'Business Startup Strategies & Core Business Operations',
-    duration: '40 hours',
-    year: '2022',
-    certFile: 'assets/certificates/certificate-technopreneurship.pdf',
     certDriveId: '',
   },
 ];
